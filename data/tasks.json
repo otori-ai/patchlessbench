@@ -1,0 +1,7 @@
+{
+  "default": "patchlessbench",
+  "name": "otori-ai/patchlessbench",
+  "forms": {
+    "patchlessbench": "multi-alerts"
+  }
+}
